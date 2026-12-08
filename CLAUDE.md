@@ -22,12 +22,15 @@ Credentials appear in two places — keep them in sync:
 1. `index.html` `#certifications` section (badges) + footer line + meta description
 2. `capabilities/index.html` certifications table, NAICS table, past performance
 
-Current credentials: OMWBE SEDBE (certified), King County SCS (certified), WA WEBS, MRSC Rosters,
-SAM.gov (registered). NAICS: 541512, 541519, 811210, 611420.
+The source of truth is the owner's PDF, `capabilities/Lindell-and-Associates-Capability-Statement.pdf`
+(offered as a download on the page). When the owner supplies a new PDF, overwrite that file and
+update both pages to match it.
 
-Only list credentials and named references the owner has confirmed. Named past-performance
-clients (Almon Realty, Talbott Law, Miner Rental Properties, Berkshire Hathaway HomeServices,
-Keller Williams) were confirmed as OK to name.
+Current credentials: WA OMWBE SEDBE (cert. D700031711), Washington WEBS (active). NAICS 541519
+(primary), 541511, 541512, 611420, 811210. PSC DE01, DG01, DJ01.
+
+Only list credentials and named references that appear in the PDF. The law firm reference is
+intentionally unnamed.
 - `downloads/rustdesk-setup.exe` — pre-configured RustDesk Windows installer
 
 ---

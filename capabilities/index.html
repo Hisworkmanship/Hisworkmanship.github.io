@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Capability Statement | Lindell and Associates</title>
-  <meta name="description" content="Capability statement for Lindell and Associates, an OMWBE-certified SEDBE IT services small business in Yakima, WA. NAICS 541512, 541519, 811210, 611420. King County SCS, WA WEBS, MRSC Rosters, SAM.gov." />
+  <meta name="description" content="Capability statement for Lindell and Associates, a WA OMWBE-certified SEDBE IT services small business in Yakima, WA. NAICS 541519 (primary), 541511, 541512, 611420, 811210. Registered in Washington WEBS." />
   <link rel="icon" type="image/png" href="/images/logo-only.png" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
@@ -65,8 +65,12 @@
       border: 0;
       border-radius: 50px;
       padding: 9px 20px;
-      cursor: pointer;
+      text-decoration: none;
     }
+    .nav-actions a.btn-print { color: var(--white); display: inline-block; }
+
+    table th[colspan], table tr > th:first-child:not(:only-child) { width: 34%; }
+    span.code { font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: var(--cyan); }
 
     main {
       max-width: 1000px;
@@ -194,7 +198,7 @@
       main { padding: 36px 16px 60px; }
       nav { padding: 0 16px; height: 68px; }
       .nav-logo img { height: 50px; }
-      .nav-actions a { display: none; }
+      .nav-actions a:not(.btn-print) { display: none; }
       .grid-2 { grid-template-columns: 1fr; gap: 0; }
       .cert-flag { text-align: left; }
       th, td { padding: 0.55rem 0.4rem; }
@@ -222,7 +226,7 @@
     <a href="/" class="nav-logo"><img src="/images/logo-banner.png" alt="Lindell and Associates" /></a>
     <div class="nav-actions">
       <a href="/">← Main site</a>
-      <button class="btn-print" onclick="window.print()">Print / Save PDF</button>
+      <a class="btn-print" href="Lindell-and-Associates-Capability-Statement.pdf" download>Download PDF</a>
     </div>
   </nav>
 
@@ -231,68 +235,42 @@
       <div>
         <span class="label">Capability Statement</span>
         <h1>Lindell and Associates</h1>
-        <p class="tagline">Remote IT Services &amp; Technical Support · Yakima, Washington</p>
+        <p class="tagline">Technology That Works For You</p>
       </div>
       <div class="cert-flag">
-        <strong>OMWBE Certified SEDBE</strong>
-        <span>Washington State small business</span>
+        <strong>WA OMWBE Certified SEDBE</strong>
+        <span>Certificate No. D700031711</span>
       </div>
     </header>
 
     <section>
       <h2>Company Overview</h2>
-      <p>Lindell and Associates is a Yakima, Washington IT services firm led by Mike Lindell, a principal consultant with more than 45 years in the computer industry. The firm provides remote technical support, systems maintenance, network support, end-user training, and AI tool adoption for organizations that need dependable IT help without a full-time in-house staff. Services are delivered remotely statewide, which keeps response times short and travel costs off the invoice.</p>
+      <p>IT support for organizations without large in-house IT departments. <strong>Remote support statewide across Washington</strong> and <strong>on-site service throughout Yakima, the Tri-Cities, and Central Washington.</strong></p>
     </section>
 
     <div class="grid-2">
       <section>
         <h2>Core Competencies</h2>
         <ul class="checks">
-          <li><strong>Help desk &amp; remote support</strong> for end users and small offices</li>
-          <li><strong>Workstation maintenance</strong>: Windows and macOS diagnostics, repair, tune-up, malware removal</li>
-          <li><strong>Network support</strong>: setup, troubleshooting, and security hardening</li>
-          <li><strong>Cybersecurity fundamentals</strong>: data protection practices and risk reduction for small offices</li>
-          <li><strong>Systems installation &amp; migration</strong> consulting for hardware and software upgrades</li>
-          <li><strong>End-user training</strong>: one-on-one and group sessions on staff software and workflows</li>
-          <li><strong>AI tool integration</strong>: selecting and adopting AI productivity tools in daily operations</li>
+          <li>Help desk &amp; on-demand remote support</li>
+          <li>PC &amp; Mac maintenance and hardware repair</li>
+          <li>Network setup, administration &amp; security</li>
+          <li>Basic cybersecurity &amp; data backup</li>
+          <li>Software installation &amp; AI tool integration</li>
+          <li>End-user computer &amp; software training</li>
+          <li>Custom software support &amp; website design</li>
         </ul>
       </section>
 
       <section>
         <h2>Differentiators</h2>
         <ul class="checks">
-          <li><strong>45+ years</strong> of hands-on IT, consulting, and classroom instruction experience</li>
-          <li><strong>Long-term client retention</strong>: many client relationships span 10 to 15+ years</li>
-          <li><strong>Fully remote delivery</strong>: fast turnaround with no on-site scheduling delays or travel charges</li>
-          <li><strong>Cross-platform</strong>: supports mixed Windows and Mac environments</li>
-          <li><strong>Plain-language support</strong> for non-technical staff, reducing repeat calls</li>
-          <li><strong>Direct principal access</strong>: work is performed by the owner, not subcontracted</li>
+          <li><strong>45+ years</strong> in the computer industry</li>
+          <li><strong>Client relationships of 10 to 20+ years</strong></li>
+          <li><strong>Owner-direct service</strong>: you work with the person who does the work</li>
+          <li><strong>Fast response</strong> by remote session, with on-site visits when needed</li>
+          <li>Technical issues explained in <strong>plain language</strong></li>
         </ul>
-      </section>
-    </div>
-
-    <div class="grid-2">
-      <section>
-        <h2>Certifications &amp; Registrations</h2>
-        <table>
-          <tr><th>Program</th><th>Status</th></tr>
-          <tr><td>WA OMWBE, Socially and Economically Disadvantaged Business Enterprise (SEDBE)</td><td>Certified</td></tr>
-          <tr><td>King County Small Contractors and Suppliers (SCS)</td><td>Certified</td></tr>
-          <tr><td>Washington's Electronic Business Solution (WEBS)</td><td>Registered</td></tr>
-          <tr><td>MRSC Rosters (Washington local governments)</td><td>Registered</td></tr>
-          <tr><td>SAM.gov (federal)</td><td>Registered</td></tr>
-        </table>
-      </section>
-
-      <section>
-        <h2>NAICS Codes</h2>
-        <table>
-          <tr><th>Code</th><th>Description</th></tr>
-          <tr><td class="code">541512</td><td>Computer Systems Design Services</td></tr>
-          <tr><td class="code">541519</td><td>Other Computer Related Services</td></tr>
-          <tr><td class="code">811210</td><td>Electronic and Precision Equipment Repair and Maintenance</td></tr>
-          <tr><td class="code">611420</td><td>Computer Training</td></tr>
-        </table>
       </section>
     </div>
 
@@ -300,40 +278,42 @@
       <h2>Past Performance</h2>
       <div class="refs">
         <div class="ref">
-          <h3>Almon Realty</h3>
-          <div class="meta">Real estate brokerage · Yakima, WA</div>
-          <p>Office-wide IT support for the firm's brokers, covering workstations, software, and day-to-day technical issues.</p>
+          <h3>Berkshire Hathaway HomeServices brokerage</h3>
+          <div class="meta">Yakima &amp; Richland, WA · Client since 2004</div>
+          <p>Multi-office, multi-user support for agents and staff. Set up unattended remote access; prepare new agents' laptops with all office network printer drivers; traced and fixed the root cause of recurring printer-driver failures across several laptops; upgraded Lone Wolf Back Office after a full data backup.</p>
         </div>
         <div class="ref">
-          <h3>Talbott Law LLC</h3>
-          <div class="meta">Law firm</div>
-          <p>Remote support for a mixed PC and Mac office, including resolution of major system issues and ongoing help desk.</p>
+          <h3>Law firm</h3>
+          <div class="meta">Yakima, WA · Ongoing PC and Mac support</div>
+          <p>After a staff departure locked the office out of key systems, regained control of the firm's QuickBooks Online account, removed the former employee's access, and restored email. Repaired a Dell desktop and migrated files and mail to it; installed Office 365 and QuickBooks; reconfigured a Xerox multifunction printer on-site.</p>
         </div>
         <div class="ref">
-          <h3>Miner Rental Properties LLC</h3>
-          <div class="meta">Property management · 15+ years</div>
-          <p>Ongoing remote technical support with prompt turnaround on support requests.</p>
-        </div>
-        <div class="ref">
-          <h3>Berkshire Hathaway HomeServices</h3>
-          <div class="meta">Real estate · multiple agents</div>
-          <p>Remote support, troubleshooting, and software training for agents adapting to changing real estate technology.</p>
-        </div>
-        <div class="ref">
-          <h3>Keller Williams</h3>
-          <div class="meta">Real estate · 10+ years</div>
-          <p>Computer upgrades, repairs, and remote troubleshooting.</p>
+          <h3>Real estate broker, Keller Williams</h3>
+          <div class="meta">Yakima, WA · Client for 10+ years</div>
+          <p>Migrated a Surface Pro to a new desktop PC; set up Microsoft and Dropbox accounts; installed a printer and document scanner and trained the client to use them; repaired a laptop display; configured automatic nightly backups to a 4 TB drive and verified them.</p>
         </div>
       </div>
+    </section>
+
+    <section>
+      <h2>Company Data</h2>
+      <table>
+        <tr><th>Legal name</th><td>Mike Dewayne Lindell, DBA Lindell and Associates</td></tr>
+        <tr><th>WA UBI</th><td>604 184 481</td></tr>
+        <tr><th>OMWBE SEDBE cert. no.</th><td>D700031711</td></tr>
+        <tr><th>NAICS</th><td><span class="code">541519</span> (primary) · 541511 · 541512 · 611420 · 811210</td></tr>
+        <tr><th>PSC</th><td>DE01 · DG01 · DJ01</td></tr>
+        <tr><th>Registrations</th><td>Washington WEBS (active)</td></tr>
+        <tr><th>Business size</th><td>Small business, owner-operated</td></tr>
+      </table>
     </section>
 
     <section class="contact-box">
       <div>
         <h2>Point of Contact</h2>
-        <p><strong style="color:var(--white)">Mike Lindell</strong>, Owner &amp; Principal Consultant<br>Yakima, WA · mikelindell.info</p>
+        <p><strong style="color:var(--white)">Mike Lindell</strong>, Owner<br>105 West Washington Ave., Unit 26, Yakima, WA 98903<br><a href="tel:+15099613996" style="color:var(--cyan)">509-961-3996</a> · <a href="mailto:mike@mikelindell.info" style="color:var(--cyan)">mike@mikelindell.info</a></p>
       </div>
-      <a href="/#contact" class="btn-primary">Request a Quote</a>
-      <p class="print-only">Contact: mikelindell.info/#contact</p>
+      <a href="Lindell-and-Associates-Capability-Statement.pdf" download class="btn-primary">Download PDF</a>
     </section>
   </main>
 
