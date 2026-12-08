@@ -311,7 +311,18 @@
     <section class="contact-box">
       <div>
         <h2>Point of Contact</h2>
-        <p><strong style="color:var(--white)">Mike Lindell</strong>, Owner<br>105 West Washington Ave., Unit 26, Yakima, WA 98903<br><a href="tel:+15099613996" style="color:var(--cyan)">509-961-3996</a> · <a href="mailto:mike@mikelindell.info" style="color:var(--cyan)">mike@mikelindell.info</a></p>
+        <p><strong style="color:var(--white)">Mike Lindell</strong>, Owner<br>Yakima, WA<br><a href="tel:+15099613996" style="color:var(--cyan)">509-961-3996</a> · <span id="email"><a href="/#contact" style="color:var(--cyan)">Email via contact form</a></span></p>
+        <script>
+          (function () {
+            var addr = ['mike', 'mikelindell.info'].join('@');
+            var a = document.createElement('a');
+            a.href = 'mai' + 'lto:' + addr;
+            a.textContent = addr;
+            a.style.color = 'var(--cyan)';
+            var slot = document.getElementById('email');
+            slot.replaceChildren(a);
+          })();
+        </script>
       </div>
       <a href="Lindell-and-Associates-Capability-Statement.pdf" download class="btn-primary">Download PDF</a>
     </section>
