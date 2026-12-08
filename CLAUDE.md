@@ -10,6 +10,27 @@ Live at **mikelindell.info** (served from the `main` branch root).
 - `IMG_5489.png` — wide logo (used in About card)
 - `IMG_5491.png` — square logo (used in nav and footer)
 - `support/index.html` — remote support download page (unlisted)
+- `capabilities/index.html` — government capability statement (linked from nav "Government", the
+  homepage Certifications section, and the footer). Printable: the Print button / browser print
+  produces a white, PDF-ready version via `@media print`.
+
+---
+
+## Certifications & Government Content
+
+Credentials appear in two places — keep them in sync:
+1. `index.html` `#certifications` section (badges) + footer line + meta description
+2. `capabilities/index.html` certifications table, NAICS table, past performance
+
+The source of truth is the owner's PDF, `capabilities/Lindell-and-Associates-Capability-Statement.pdf`
+(offered as a download on the page). When the owner supplies a new PDF, overwrite that file and
+update both pages to match it.
+
+Current credentials: WA OMWBE SEDBE (cert. D700031711), Washington WEBS (active). NAICS 541519
+(primary), 541511, 541512, 611420, 811210. PSC DE01, DG01, DJ01.
+
+Only list credentials and named references that appear in the PDF. The law firm reference is
+intentionally unnamed.
 - `downloads/rustdesk-setup.exe` — pre-configured RustDesk Windows installer
 
 ---
