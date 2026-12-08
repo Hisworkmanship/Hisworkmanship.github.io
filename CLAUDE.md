@@ -10,6 +10,24 @@ Live at **mikelindell.info** (served from the `main` branch root).
 - `IMG_5489.png` — wide logo (used in About card)
 - `IMG_5491.png` — square logo (used in nav and footer)
 - `support/index.html` — remote support download page (unlisted)
+- `capabilities/index.html` — government capability statement (linked from nav "Government", the
+  homepage Certifications section, and the footer). Printable: the Print button / browser print
+  produces a white, PDF-ready version via `@media print`.
+
+---
+
+## Certifications & Government Content
+
+Credentials appear in two places — keep them in sync:
+1. `index.html` `#certifications` section (badges) + footer line + meta description
+2. `capabilities/index.html` certifications table, NAICS table, past performance
+
+Current credentials: OMWBE SEDBE (certified), King County SCS (certified), WA WEBS, MRSC Rosters,
+SAM.gov (registered). NAICS: 541512, 541519, 811210, 611420.
+
+Only list credentials and named references the owner has confirmed. Named past-performance
+clients (Almon Realty, Talbott Law, Miner Rental Properties, Berkshire Hathaway HomeServices,
+Keller Williams) were confirmed as OK to name.
 - `downloads/rustdesk-setup.exe` — pre-configured RustDesk Windows installer
 
 ---

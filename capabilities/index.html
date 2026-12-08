@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capability Statement | Lindell and Associates</title>
+  <meta name="description" content="Capability statement for Lindell and Associates, an OMWBE-certified SEDBE IT services small business in Yakima, WA. NAICS 541512, 541519, 811210, 611420. King County SCS, WA WEBS, MRSC Rosters, SAM.gov." />
+  <link rel="icon" type="image/png" href="/images/logo-only.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #080d1a;
+      --navy2:  #0d1528;
+      --cyan:   #00d4ff;
+      --purple: #7b2ff7;
+      --white:  #ffffff;
+      --gray:   #a0aec0;
+      --light:  #e2e8f0;
+      --line:   rgba(255,255,255,0.08);
+      --card:   rgba(255,255,255,0.03);
+      --grad:   linear-gradient(135deg, #00d4ff, #7b2ff7);
+      --radius: 14px;
+    }
+
+    html { font-size: 16px; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; line-height: 1.15; }
+
+    nav {
+      padding: 0 5%;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(8,13,26,0.92);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 1px 0 rgba(0,212,255,0.12);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-logo img { height: 64px; width: auto; display: block; }
+
+    .nav-actions { display: flex; gap: 1.5rem; align-items: center; }
+    .nav-actions a { color: var(--gray); text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    .nav-actions a:hover { color: var(--cyan); }
+
+    .btn-print {
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--white);
+      background: var(--grad);
+      border: 0;
+      border-radius: 50px;
+      padding: 9px 20px;
+      cursor: pointer;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 5% 80px;
+    }
+
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 2rem;
+      flex-wrap: wrap;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid transparent;
+      border-image: var(--grad) 1;
+      margin-bottom: 2.5rem;
+    }
+
+    .label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--cyan);
+      margin-bottom: 0.6rem;
+    }
+
+    .doc-header h1 { font-size: clamp(2rem, 5vw, 2.8rem); letter-spacing: -0.02em; }
+    .doc-header .tagline { color: var(--gray); margin-top: 0.4rem; }
+
+    .cert-flag {
+      border: 1px solid rgba(0,212,255,0.35);
+      background: rgba(0,212,255,0.06);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.2rem;
+      text-align: right;
+    }
+
+    .cert-flag strong { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; color: var(--cyan); }
+    .cert-flag span { font-size: 0.8rem; color: var(--gray); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    section { margin-bottom: 2.5rem; }
+
+    h2 {
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    p { color: var(--light); }
+
+    ul.checks { list-style: none; display: grid; gap: 0.55rem; }
+    ul.checks li { position: relative; padding-left: 1.4rem; color: var(--light); font-size: 0.95rem; }
+    ul.checks li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0.55em;
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--grad);
+    }
+    ul.checks strong { color: var(--white); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--gray); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; }
+    td { color: var(--light); }
+    td.code { font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: var(--cyan); white-space: nowrap; }
+
+    .refs { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; }
+    .ref {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.2rem;
+    }
+    .ref h3 { font-size: 1rem; margin-bottom: 0.2rem; }
+    .ref .meta { font-size: 0.78rem; color: var(--cyan); margin-bottom: 0.5rem; }
+    .ref p { font-size: 0.9rem; color: var(--gray); }
+
+    .contact-box {
+      background: rgba(0,212,255,0.04);
+      border: 1px solid rgba(0,212,255,0.2);
+      border-radius: 20px;
+      padding: 1.8rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .contact-box h2 { border: 0; padding: 0; margin-bottom: 0.3rem; }
+    .contact-box p { color: var(--gray); font-size: 0.95rem; }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 14px 30px;
+      background: var(--grad);
+      color: var(--white);
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 1.5rem 5%;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--gray);
+    }
+
+    @media (max-width: 760px) {
+      main { padding: 36px 16px 60px; }
+      nav { padding: 0 16px; height: 68px; }
+      .nav-logo img { height: 50px; }
+      .nav-actions a { display: none; }
+      .grid-2 { grid-template-columns: 1fr; gap: 0; }
+      .cert-flag { text-align: left; }
+      th, td { padding: 0.55rem 0.4rem; }
+      .contact-box { padding: 1.4rem; }
+    }
+
+    @media print {
+      @page { margin: 0.5in; }
+      :root { --white: #000; --light: #222; --gray: #555; --cyan: #0a5f8a; --line: #ccc; --card: #fff; }
+      body { background: #fff; color: #000; font-size: 11pt; }
+      nav, footer, .btn-print, .contact-box .btn-primary { display: none; }
+      main { padding: 0; max-width: none; }
+      .doc-header { border-image: none; border-bottom: 2px solid #0a5f8a; }
+      .cert-flag, .ref, .contact-box { background: #fff; border-color: #bbb; }
+      section, .ref { break-inside: avoid; }
+      .print-only { display: block !important; }
+    }
+
+    .print-only { display: none; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo"><img src="/images/logo-banner.png" alt="Lindell and Associates" /></a>
+    <div class="nav-actions">
+      <a href="/">← Main site</a>
+      <button class="btn-print" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </nav>
+
+  <main>
+    <header class="doc-header">
+      <div>
+        <span class="label">Capability Statement</span>
+        <h1>Lindell and Associates</h1>
+        <p class="tagline">Remote IT Services &amp; Technical Support · Yakima, Washington</p>
+      </div>
+      <div class="cert-flag">
+        <strong>OMWBE Certified SEDBE</strong>
+        <span>Washington State small business</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Company Overview</h2>
+      <p>Lindell and Associates is a Yakima, Washington IT services firm led by Mike Lindell, a principal consultant with more than 45 years in the computer industry. The firm provides remote technical support, systems maintenance, network support, end-user training, and AI tool adoption for organizations that need dependable IT help without a full-time in-house staff. Services are delivered remotely statewide, which keeps response times short and travel costs off the invoice.</p>
+    </section>
+
+    <div class="grid-2">
+      <section>
+        <h2>Core Competencies</h2>
+        <ul class="checks">
+          <li><strong>Help desk &amp; remote support</strong> for end users and small offices</li>
+          <li><strong>Workstation maintenance</strong>: Windows and macOS diagnostics, repair, tune-up, malware removal</li>
+          <li><strong>Network support</strong>: setup, troubleshooting, and security hardening</li>
+          <li><strong>Cybersecurity fundamentals</strong>: data protection practices and risk reduction for small offices</li>
+          <li><strong>Systems installation &amp; migration</strong> consulting for hardware and software upgrades</li>
+          <li><strong>End-user training</strong>: one-on-one and group sessions on staff software and workflows</li>
+          <li><strong>AI tool integration</strong>: selecting and adopting AI productivity tools in daily operations</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Differentiators</h2>
+        <ul class="checks">
+          <li><strong>45+ years</strong> of hands-on IT, consulting, and classroom instruction experience</li>
+          <li><strong>Long-term client retention</strong>: many client relationships span 10 to 15+ years</li>
+          <li><strong>Fully remote delivery</strong>: fast turnaround with no on-site scheduling delays or travel charges</li>
+          <li><strong>Cross-platform</strong>: supports mixed Windows and Mac environments</li>
+          <li><strong>Plain-language support</strong> for non-technical staff, reducing repeat calls</li>
+          <li><strong>Direct principal access</strong>: work is performed by the owner, not subcontracted</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <section>
+        <h2>Certifications &amp; Registrations</h2>
+        <table>
+          <tr><th>Program</th><th>Status</th></tr>
+          <tr><td>WA OMWBE, Socially and Economically Disadvantaged Business Enterprise (SEDBE)</td><td>Certified</td></tr>
+          <tr><td>King County Small Contractors and Suppliers (SCS)</td><td>Certified</td></tr>
+          <tr><td>Washington's Electronic Business Solution (WEBS)</td><td>Registered</td></tr>
+          <tr><td>MRSC Rosters (Washington local governments)</td><td>Registered</td></tr>
+          <tr><td>SAM.gov (federal)</td><td>Registered</td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>NAICS Codes</h2>
+        <table>
+          <tr><th>Code</th><th>Description</th></tr>
+          <tr><td class="code">541512</td><td>Computer Systems Design Services</td></tr>
+          <tr><td class="code">541519</td><td>Other Computer Related Services</td></tr>
+          <tr><td class="code">811210</td><td>Electronic and Precision Equipment Repair and Maintenance</td></tr>
+          <tr><td class="code">611420</td><td>Computer Training</td></tr>
+        </table>
+      </section>
+    </div>
+
+    <section>
+      <h2>Past Performance</h2>
+      <div class="refs">
+        <div class="ref">
+          <h3>Almon Realty</h3>
+          <div class="meta">Real estate brokerage · Yakima, WA</div>
+          <p>Office-wide IT support for the firm's brokers, covering workstations, software, and day-to-day technical issues.</p>
+        </div>
+        <div class="ref">
+          <h3>Talbott Law LLC</h3>
+          <div class="meta">Law firm</div>
+          <p>Remote support for a mixed PC and Mac office, including resolution of major system issues and ongoing help desk.</p>
+        </div>
+        <div class="ref">
+          <h3>Miner Rental Properties LLC</h3>
+          <div class="meta">Property management · 15+ years</div>
+          <p>Ongoing remote technical support with prompt turnaround on support requests.</p>
+        </div>
+        <div class="ref">
+          <h3>Berkshire Hathaway HomeServices</h3>
+          <div class="meta">Real estate · multiple agents</div>
+          <p>Remote support, troubleshooting, and software training for agents adapting to changing real estate technology.</p>
+        </div>
+        <div class="ref">
+          <h3>Keller Williams</h3>
+          <div class="meta">Real estate · 10+ years</div>
+          <p>Computer upgrades, repairs, and remote troubleshooting.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-box">
+      <div>
+        <h2>Point of Contact</h2>
+        <p><strong style="color:var(--white)">Mike Lindell</strong>, Owner &amp; Principal Consultant<br>Yakima, WA · mikelindell.info</p>
+      </div>
+      <a href="/#contact" class="btn-primary">Request a Quote</a>
+      <p class="print-only">Contact: mikelindell.info/#contact</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Lindell and Associates · OMWBE Certified SEDBE · Yakima, WA</footer>
+
+</body>
+</html>

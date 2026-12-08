@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lindell and Associates | Remote IT Consulting — Yakima, WA</title>
-  <meta name="description" content="Lindell and Associates offers remote IT consulting for small businesses and individuals in Yakima, WA and beyond. PC & Mac support, network help, AI integration, and more." />
+  <meta name="description" content="Lindell and Associates offers remote IT consulting for small businesses and individuals in Yakima, WA and beyond. OMWBE-certified SEDBE small business. PC & Mac support, network help, AI integration, and more." />
   <meta property="og:title" content="Lindell and Associates | Remote IT Consulting — Yakima, WA" />
   <meta property="og:description" content="Over 45 years of IT experience. Remote support for small businesses and individuals — no waiting, no hassle." />
   <meta property="og:type" content="website" />
@@ -87,14 +87,16 @@
 
     .nav-links {
       display: flex;
-      gap: 3.75rem;
+      align-items: center;
+      gap: clamp(1.1rem, 2.4vw, 3.75rem);
       list-style: none;
     }
 
     .nav-links a {
       color: var(--gray);
       text-decoration: none;
-      font-size: 1.35rem;
+      white-space: nowrap;
+      font-size: clamp(1rem, 1.5vw, 1.35rem);
       font-weight: 500;
       transition: color var(--transition);
     }
@@ -102,12 +104,12 @@
     .nav-links a:hover { color: var(--cyan); }
 
     .nav-links .nav-cta {
-      padding: 15px 36px;
+      padding: 15px clamp(18px, 2.4vw, 36px);
       background: var(--grad);
       color: var(--white);
       border-radius: 50px;
       font-weight: 600;
-      font-size: 1.275rem;
+      font-size: clamp(0.95rem, 1.4vw, 1.275rem);
       transition: opacity var(--transition), transform var(--transition);
     }
 
@@ -311,6 +313,62 @@
       color: var(--gray);
       max-width: 560px;
       line-height: 1.7;
+    }
+
+    /* ─── Certifications ────────────────────────────── */
+    #certifications {
+      padding: 70px 5%;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .certs-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(260px, 1fr) 2fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .certs-intro .section-title { font-size: clamp(1.7rem, 3vw, 2.3rem); }
+    .certs-intro .section-sub { margin-bottom: 1.8rem; }
+
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .certs-grid { grid-template-columns: 1fr; }
+    }
+
+    .cert-badge {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.3rem;
+    }
+
+    .cert-badge.featured {
+      grid-column: 1 / -1;
+      background: rgba(0,212,255,0.05);
+      border-color: rgba(0,212,255,0.3);
+    }
+
+    .cert-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .cert-badge.featured .cert-name { font-size: 1.3rem; color: var(--cyan); }
+
+    .cert-desc { font-size: 0.85rem; color: var(--gray); line-height: 1.5; }
+
+    @media (max-width: 900px) {
+      .certs-inner { grid-template-columns: 1fr; gap: 2rem; }
     }
 
     /* ─── Services ──────────────────────────────────── */
@@ -903,10 +961,14 @@
         flex-wrap: wrap;
       }
 
+    }
+
+    @media (max-width: 1100px) {
       .nav-toggle { display: flex; }
 
       .nav-links {
         display: none;
+        align-items: flex-start;
         flex-direction: column;
         position: fixed;
         top: 105px;
@@ -950,6 +1012,7 @@
       <li><a href="#about-section">About</a></li>
       <li><a href="#customers">Who I Help</a></li>
       <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="capabilities/">Government</a></li>
       <li><a href="#contact" class="nav-cta">Get Help Now</a></li>
     </ul>
   </nav>
@@ -988,6 +1051,41 @@
       <div class="stat">
         <div class="stat-number">PC &amp; Mac</div>
         <div class="stat-label">Platforms</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <div class="certs-inner">
+      <div class="certs-intro reveal">
+        <span class="section-label">Certified &amp; Registered</span>
+        <h2 class="section-title">A Certified Small Business, <span>Ready for Public Contracts</span></h2>
+        <p class="section-sub">Lindell and Associates is state-certified and registered with the vendor systems Washington agencies and local governments use to find suppliers.</p>
+        <a href="capabilities/" class="btn-secondary">View Capability Statement →</a>
+      </div>
+
+      <div class="certs-grid reveal reveal-delay-1">
+        <div class="cert-badge featured">
+          <div class="cert-name">OMWBE Certified SEDBE</div>
+          <div class="cert-desc">Socially and Economically Disadvantaged Business Enterprise, certified by the Washington State Office of Minority and Women's Business Enterprises</div>
+        </div>
+        <div class="cert-badge">
+          <div class="cert-name">King County SCS</div>
+          <div class="cert-desc">Certified Small Contractors and Suppliers</div>
+        </div>
+        <div class="cert-badge">
+          <div class="cert-name">WA WEBS</div>
+          <div class="cert-desc">Registered vendor, Washington's Electronic Business Solution</div>
+        </div>
+        <div class="cert-badge">
+          <div class="cert-name">MRSC Rosters</div>
+          <div class="cert-desc">Registered with MRSC Rosters for Washington local governments</div>
+        </div>
+        <div class="cert-badge">
+          <div class="cert-name">SAM.gov</div>
+          <div class="cert-desc">Registered in the federal System for Award Management</div>
+        </div>
       </div>
     </div>
   </section>
@@ -1263,7 +1361,7 @@
     <span class="footer-logo">
       <img src="images/logo-banner.png" alt="Lindell and Associates" loading="lazy" />
     </span>
-    <p>© 2026 Lindell and Associates. All rights reserved.</p>
+    <p>© 2026 Lindell and Associates. All rights reserved. · OMWBE Certified SEDBE · <a href="capabilities/" style="color:var(--cyan);text-decoration:none">Capability Statement</a></p>
     <span class="footer-location">📍 Yakima, WA</span>
   </footer>
 
